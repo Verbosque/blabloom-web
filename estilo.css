@@ -21,3 +21,6 @@ li::marker{color:var(--naranja)}
 .grande{font-size:1.2rem}
 .foto{display:block;width:100%;height:auto;border-radius:18px}
 footer{color:var(--suave);border-top:1px solid var(--linea);margin-top:2rem}
+html[lang=ja] body{font-family:Figtree,"Hiragino Sans","Yu Gothic UI","Noto Sans JP",system-ui,sans-serif;line-height:1.8}
+html[lang=ja] h1{font-family:"Hiragino Maru Gothic ProN",Figtree,"Yu Gothic UI","Noto Sans JP",sans-serif;font-weight:700;font-size:clamp(1.6rem,5vw,2.4rem);line-height:1.35;word-break:auto-phrase}
+header nav{flex-wrap:wrap}
